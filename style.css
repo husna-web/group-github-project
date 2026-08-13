@@ -450,3 +450,20 @@ height:100vh;
         left: 0;
     }
 }
+form{
+    height: 50%;
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    /* justify-content: center; */
+    align-items: center;
+    gap: 20px;
+    border: 1px solid black;
+}
+input, textarea{
+    width: 25%;
+    padding: 10px;
+    border: 1px solid black;
+}
+
+
