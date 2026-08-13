@@ -8,6 +8,7 @@
 body{
     overflow-x: hidden;
 }
+
 .navbar{
     /* height: 85px; */
      position: fixed;
@@ -69,7 +70,7 @@ position: relative;
     padding-left: 90px;
 }
 span{
-color: rgb(230, 164, 140) ;
+color:#c5a47e ;
     font-size: 1.3em;
     letter-spacing: 2px;
     font-weight: lighter;
@@ -94,7 +95,7 @@ P{
     
 }
 button{
-    background-color: rgb(230, 164, 140);
+    background-color: #c5a47e;
     color:rgb(73, 71, 71);
     padding: 10px;
     width: 120px;
@@ -303,6 +304,35 @@ color: white;
       font-size: 16px;
       font-weight: 100;
 }
+.about-section{
+     background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+    url(//hips.hearstapps.com/hmg-prod/images/edc020124lauder-004-656776cf4986f.jpg);
+     height: 60vh;
+    max-width: 100%;
+   
+    background-repeat: no-repeat;
+background-position: center;
+background-size: cover;
+position: relative;
+
+ display: flex;
+ flex-direction: column;
+ justify-content: center;  
+}  
+.about{
+    text-align: center;
+}
+/* /////exp//// */
+
+.experience {
+  position: relative;
+height:100vh;
+  width: 100%;
+   background: url(https://images.homify.com/v1443707104/p/photo/image/962351/Kloof_Rd_by_Nico_van_der_Meulen_Architects_07_resize.jpg) center/cover no-repeat;
+}
+
+
+
 
 @media (max-width: 768px){
 
@@ -420,5 +450,3 @@ color: white;
         left: 0;
     }
 }
-
-

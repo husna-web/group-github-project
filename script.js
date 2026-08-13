@@ -3,3 +3,5 @@ window.addEventListener("scroll", function () {
 
   nav.classList.toggle("scrolled", window.scrollY > 80);
 });
+
+
